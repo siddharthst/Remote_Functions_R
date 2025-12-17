@@ -1,0 +1,1 @@
+The repository contains functions that might be sourced from other packages—in such case, the license for those functions follows the license of the source repository/package. Otherwise, all functions written by me are governed by AGPL-3.0. Please contact me for a digital copy of the license. 
